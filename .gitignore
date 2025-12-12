@@ -1,3 +1,5 @@
 /venv 
 /dataset
 /tutorial 
+/__pycache__
+*.pyc
